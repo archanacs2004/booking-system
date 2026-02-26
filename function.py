@@ -85,6 +85,7 @@ def sum(a,*b):
      c=(a+b) 
      print("c") 
 sum(1,2,3,4,5,7)
+gautham is good 
 
     
 
