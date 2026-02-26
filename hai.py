@@ -14,3 +14,4 @@ def name(word):
         print("not palindrome")
 value=input("enter a word")
 name(value)
+archana is very gud
